@@ -6,3 +6,8 @@ def add(a, b):
 
 result = add(a,b)
 print("Sum:", result)
+
+def sub(a,b):
+    return a-b
+
+print("Sub:",sub(a,b))
